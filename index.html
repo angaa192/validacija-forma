@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formas validācija</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="wrap">
+    <h1>Formas validācija un kļūdas</h1>
+    <p class="muted">2 ievades lauki + poga + JS validācija (if/else) + kļūdu ziņojumi</p>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2 class="wt">Reģistrācijas forma</h2>
+
+      <form id="forma" novalidate>
+        <label for="epasts">E-pasts</label>
+        <input id="epasts" type="text" placeholder="name@example.com" />
+
+        <label for="parole">Parole</label>
+        <input id="parole" type="password" placeholder="vismaz 6 simboli" />
+
+        <button type="submit">Nosūtīt</button>
+        <p id="zinojums" class="msg"></p>
+      </form>
+
+      <details class="hint">
+        <summary>Kādas kļūdas tiek pārbaudītas?</summary>
+        <ul>
+          <li>Tukši lauki</li>
+          <li>Nekorekts e-pasts (nav <code>@</code> vai <code>.</code>)</li>
+          <li>Parole īsāka par 6 simboliem</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
